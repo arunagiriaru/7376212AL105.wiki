@@ -8,7 +8,7 @@ Welcome to the 7376212AL105 wiki!
 ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/6f3facaa-8d65-4b14-be1d-53e5e2555052)
 
 3) Downloaded Golang version 1.21.1
-![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/bf90c403-7a68-4f31-9fc4-70db3cca6e10)
+![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/a6a652fb-806b-4287-b1bc-d9fea7c3438f)
 
 4) Added Go extension in the VScode
 ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/c15dfc17-37a0-4ff3-9914-9319d6428cec)
