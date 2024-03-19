@@ -37,25 +37,12 @@ Welcome to the 7376212AL105 wiki!
 
 ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/b1df2424-7184-40e2-85d3-8d32a26af521)
 
-11)CREATED A DOCKERFILE TO DOCKERIZE THE CONTAINER FOR OUR APPLICATION
-![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/90ae1634-4759-43ef-9b98-59007e26a61c)
+10)built docker image & pushed it to dockerhub
+![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/cf88e61b-c7aa-494d-a8db-e61998d088bd)
+![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/d04843ca-230a-4d17-8870-35010bfb5dde)
 
+11)pushed source codes to github
 
-12)SIZE OF THE IMAGE BEFORE COMPRESSING
-![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/7f4020f7-4d3d-413f-8934-8d7828144a2d)
-
-
-13)NEW DOCKERFILE
-![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/94918803-388b-49e4-87aa-6135b06c0ae3)
-
-
-14)COMPRESSED DOCKER IMAGE WITH LESS SIZE
-
-15)PUSHING DOCKER IMAGE TO THE DOCKER HUB ---> logged in to docker ---> tagged the image with my username ---> push the image
-
-16)DOCKER HUB
-
-17)PUSHING THE SOURCE CODE TO GITHUB REPOSITORY
 
 
 
