@@ -26,11 +26,16 @@ Welcome to the 7376212AL105 wiki!
 8)CREATE A DIRECTORY "http-server" AND CREATE "main.go" , IMPLEMENT A BASIC REST API
 ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/a76a2f32-1157-4ce9-90a5-d118038bf2bd)
 
-9)START THE SERVER AND TEST THE ENDPOINT IN POSTMAN
+9)START THE SERVER AND TEST THE ENDPOINT IN POSTMAN & BROWSER
 ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/ab4482d2-79eb-490a-aebe-2fcc00328ee1)
 
-10)Department
 ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/74377499-f7b5-4ce4-a66b-63f8df88587e)
+
+![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/93a4cb6a-9925-400a-9f6e-702ba8c5d8af)
+
+![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/3f30cd0a-dd4c-4a3b-94bc-6bc2e56f453f)
+
+![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/b1df2424-7184-40e2-85d3-8d32a26af521)
 
 11)CREATED A DOCKERFILE TO DOCKERIZE THE CONTAINER FOR OUR APPLICATION
 ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/90ae1634-4759-43ef-9b98-59007e26a61c)
