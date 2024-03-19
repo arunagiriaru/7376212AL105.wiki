@@ -17,8 +17,8 @@ Welcome to the 7376212AL105 wiki!
 5) Downloaded Postman
 ![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/cec0ae95-e489-49fc-997c-dbe053c597fe)
 
-6) Downloaded Docker Desktop and signed in via docker hub
- ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/d82da56a-12cd-465f-a0ea-23693b407681)
+6) Downloaded Docker Desktop
+![image](https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/8a0dad42-5d1d-4c5f-a4c1-12a538374931)
 
 7)WRITTEN "Hello World" PROGRAM USING GO
 ![image](https://github.com/arunagiriaru/7376212AL105/assets/113910883/724786e0-0ba8-4759-ad80-332fd1a03988)
